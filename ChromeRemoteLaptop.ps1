@@ -1,7 +1,3 @@
-# AlwaysOn v2 - start/stop panel for keeping this laptop reachable via Chrome Remote Desktop.
-#  Always-on mode: never sleeps (lid closed too), no password after screen off, optional auto sign-in.
-#  Chrome Remote Desktop service: start/stop it from the same window.
-
 $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 if (-not $isAdmin) {
     Start-Process powershell -Verb RunAs -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$PSCommandPath`""
